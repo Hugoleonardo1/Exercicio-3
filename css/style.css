@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cor1{
+    background-color: blue;
+}
+.cor2{
+    background-color: red;
+}
+.cor3{
+    background-color: green;
+}
